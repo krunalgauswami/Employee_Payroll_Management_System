@@ -1,0 +1,507 @@
+/* ============================================================
+   PayFlow ERP - Login Page Styles (IMAGE 2 MATCH)
+   Layout: Full background image with text overlay
+   ============================================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+.pf-login-page {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  min-height: 97.5vh;
+  overflow: hidden;
+  font-family: 'Segoe UI', Roboto, -apple-system, sans-serif;
+  background: #ffffff;
+}
+
+/* ---------------- LEFT PANEL ---------------- */
+.pf-left {
+  position: relative;
+  padding: 40px 60px 60px 60px;
+  color: #fff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #0b2a5b;
+}
+
+/* Background Image — FULL COVER */
+.pf-left::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('../assets/login-hero.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  opacity: 1;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Gradient overlay — left side darker for text readability */
+.pf-left::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(11, 42, 91, 0.92) 0%,
+    rgba(11, 42, 91, 0.75) 40%,
+    rgba(11, 42, 91, 0.35) 70%,
+    rgba(11, 42, 91, 0.15) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.pf-left > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Brand */
+.pf-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pf-brand-text h1 {
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  line-height: 1.1;
+  color: #fff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+.pf-brand-text h1 span {
+  color: #4dabf7;
+}
+
+.pf-brand-text p {
+  font-size: 0.76rem;
+  color: #a8c3e8;
+  margin-top: 2px;
+  letter-spacing: 0.3px;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* Hero heading */
+.pf-hero {
+  margin-top: auto;
+  margin-bottom: 40px;
+  max-width: 460px;
+}
+
+.pf-hero h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.5px;
+  margin-bottom: 14px;
+  color: #fff;
+  text-shadow: 0 3px 20px rgba(0, 0, 0, 0.7);
+}
+
+.pf-hero h2 span {
+  color: #4dabf7;
+}
+
+.pf-subtitle {
+  font-size: 1.1rem;
+  color: #e5eefc;
+  letter-spacing: 0.3px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+/* Features */
+.pf-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 340px;
+}
+
+.pf-features li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.98rem;
+  color: #ffffff;
+  font-weight: 500;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+.pf-feat-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(77, 171, 247, 0.3);
+  border: 1.5px solid rgba(77, 171, 247, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.3);
+}
+
+.pf-feat-icon svg {
+  width: 18px;
+  height: 18px;
+  color: #4dabf7;
+}
+
+/* Wave removed */
+.pf-wave {
+  display: none;
+}
+
+/* ---------------- RIGHT PANEL ---------------- */
+.pf-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 50px;
+  background: #ffffff;
+}
+
+.pf-card {
+  width: 100%;
+  max-width: 430px;
+}
+
+.pf-card-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0b2a5b;
+  margin-bottom: 6px;
+  letter-spacing: -0.3px;
+}
+
+.pf-card-title span {
+  color: #1e6ce0;
+}
+
+.pf-card-sub {
+  font-size: 0.92rem;
+  color: #64748b;
+  margin-bottom: 28px;
+}
+
+/* Alert */
+.pf-alert {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  margin-bottom: 18px;
+}
+
+.pf-alert.success {
+  background: #ecfdf5;
+  color: #065f46;
+  border-color: #a7f3d0;
+}
+
+/* Input group */
+.pf-input-group {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #d6dee9;
+  border-radius: 10px;
+  padding: 0 14px;
+  margin-bottom: 6px;
+  background: #ffffff;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  height: 52px;
+}
+
+.pf-input-group:focus-within {
+  border-color: #1e6ce0;
+  box-shadow: 0 0 0 4px rgba(30, 108, 224, 0.12);
+}
+
+.pf-input-group.has-error {
+  border-color: #e53935;
+}
+
+.pf-input-group .pf-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  color: #64748b;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.pf-input-group .pf-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.pf-input-group input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  color: #1e293b;
+  background: transparent;
+  height: 100%;
+  padding: 0;
+  font-family: inherit;
+}
+
+.pf-input-group input::placeholder {
+  color: #94a3b8;
+}
+
+.pf-eye {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.pf-eye:hover {
+  color: #1e6ce0;
+}
+
+.pf-eye svg {
+  width: 20px;
+  height: 20px;
+}
+
+.pf-err {
+  display: block;
+  color: #e53935;
+  font-size: 0.78rem;
+  margin: 0 0 10px 4px;
+}
+
+/* Remember / forgot */
+.pf-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 8px 0 22px;
+  font-size: 0.88rem;
+}
+
+.pf-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #334155;
+  user-select: none;
+  font-weight: 500;
+}
+
+.pf-checkbox input {
+  display: none;
+}
+
+.pf-box {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  border: 1.5px solid #cbd5e1;
+  display: inline-block;
+  position: relative;
+  transition: all 0.15s;
+  background: #fff;
+}
+
+.pf-checkbox input:checked + .pf-box {
+  background: #1e6ce0;
+  border-color: #1e6ce0;
+}
+
+.pf-checkbox input:checked + .pf-box::after {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  width: 5px;
+  height: 10px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.pf-forgot {
+  color: #1e6ce0;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.pf-forgot:hover {
+  text-decoration: underline;
+}
+
+/* Submit button */
+.pf-btn {
+  width: 100%;
+  height: 52px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #1e6ce0 0%, #0d47a1 100%);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: transform 0.1s, box-shadow 0.15s, opacity 0.15s;
+  box-shadow: 0 6px 16px rgba(30, 108, 224, 0.3);
+  font-family: inherit;
+}
+
+.pf-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(30, 108, 224, 0.4);
+}
+
+.pf-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.pf-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Divider */
+.pf-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 22px 0 18px;
+  color: #94a3b8;
+  font-size: 0.82rem;
+}
+
+.pf-divider::before,
+.pf-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #e2e8f0;
+}
+
+/* Google button */
+.pf-google-btn {
+  width: 100%;
+  height: 50px;
+  border: 1.5px solid #d6dee9;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background 0.15s, border-color 0.15s;
+  font-family: inherit;
+}
+
+.pf-google-btn:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+}
+
+/* Footer */
+.pf-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 32px;
+  color: #64748b;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.pf-footer svg {
+  width: 16px;
+  height: 16px;
+  color: #1e6ce0;
+}
+
+.pf-dot {
+  color: #cbd5e1;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 1024px) {
+  .pf-left {
+    padding: 30px 40px 50px 40px;
+  }
+  .pf-hero h2 {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .pf-login-page {
+    grid-template-columns: 1fr;
+  }
+  .pf-left {
+    padding: 30px 24px 40px 24px;
+    min-height: 500px;
+  }
+  .pf-hero h2 {
+    font-size: 2.2rem;
+  }
+  .pf-subtitle {
+    margin-bottom: 24px;
+  }
+  .pf-features {
+    gap: 12px;
+    max-width: 100%;
+  }
+  .pf-right {
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  .pf-hero h2 {
+    font-size: 1.8rem;
+  }
+  .pf-card-title {
+    font-size: 1.45rem;
+  }
+  .pf-features li {
+    font-size: 0.92rem;
+  }
+  .pf-feat-icon {
+    width: 34px;
+    height: 34px;
+  }
+}
